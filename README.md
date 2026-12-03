@@ -319,4 +319,10 @@ https://play.google.com/store/apps/details?id=com.mikepenz.iconics.sample
     See the License for the specific language governing permissions and
     limitations under the License.
 
+---
 
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
